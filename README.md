@@ -199,25 +199,25 @@ ordinary parameter studies.
 
 ## Plotting a snapshot
 
-Use the `plot-npz` CLI (installed as an entry-point) or call the module
+Use the `plot_npz` CLI (installed as an entry-point) or call the module
 directly.
 
 ### Plot a single `.npz` file interactively
 
 ```bash
-uv run plot-npz deb_4_/deb_4_10000.npz
+uv run plot_npz sim_a_/sim_a_10000.npz
 ```
 
 ### Save the plot to an image file without opening a window
 
 ```bash
-uv run plot-npz deb_4_/deb_4_10000.npz --save snapshot_10000.png --no-show
+uv run plot-npz sim_a_/sim_a_10000.npz --save snapshot_10000.png --no-show
 ```
 
 ### Choose a different colormap
 
 ```bash
-uv run plot-npz deb_4_/deb_4_10000.npz --cmap plasma
+uv run plot-npz sim_a_/sim_a_10000.npz --cmap plasma
 ```
 
 The figure shows all saved fields (φ, ψ, NGF, m_f, m_l, mtb) plus the
@@ -232,25 +232,25 @@ Pass an output directory (or a glob pattern) together with `--gif`:
 ### From an entire output directory
 
 ```bash
-uv run plot-npz deb_4_ --gif growth.gif
+uv run plot_npz sim_a_ --gif growth.gif
 ```
 
 ### Control the frame rate (default 6 fps)
 
 ```bash
-uv run plot-npz deb_4_ --gif growth.gif --fps 10
+uv run plot_npz sim_a_ --gif growth.gif --fps 10
 ```
 
 ### Choose a colormap
 
 ```bash
-uv run plot-npz deb_4_ --gif growth.gif --fps 8 --cmap inferno
+uv run plot_npz sim_a_ --gif growth.gif --fps 8 --cmap inferno
 ```
 
 ### From a glob pattern
 
 ```bash
-uv run plot-npz "deb_4_/deb_4_*.npz" --gif growth.gif --fps 6
+uv run plot_npz "sim_a_/sim_a_*.npz" --gif growth.gif --fps 6
 ```
 
 Frames are sorted by the trailing step number in the filename, so the GIF
